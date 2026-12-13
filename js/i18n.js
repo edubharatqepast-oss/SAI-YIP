@@ -85,7 +85,11 @@ const dict = {
     filter_logic: "Logic",
     filter_observation: "Observation",
     filter_problem_solving: "Problem Solving",
-    filter_reasoning: "Reasoning"
+    filter_reasoning: "Reasoning",
+    presentation_title: "SAI.YIP V3 Evaluation",
+    presentation_sub: "Watch the V3 walkthrough — what changed and why it matters.",
+    presentation_open: "Open in Canva",
+    presentation_iframe_title: "SAI.YIP V3 Evaluation presentation"
   },
   ml: {
     login_title: "സ്വാഗതം",
@@ -121,7 +125,7 @@ const dict = {
     how_it_works: "SAI എങ്ങനെ മാറുന്നു: <40% എളുപ്പമാകും + മലയാളം സൂചന, >80% ലെവൽ കൂടും.",
     feature_adaptive: "അഡാപ്റ്റീവ് വെല്ലുവിളികൾ",
     feature_adaptive_body: "15 ഇരുന്നു വെല്ലുവിളികൾ. നിങ്ങളുടെ ലെവലിന് അനുസരിച്ച് മാറുന്നു.",
-    feature_bilingual: "ഇര陸語",
+    feature_bilingual: "ദ്വിഭാഷം",
     feature_bilingual_body: "ഇംഗ്ലീഷും മലയാളവും. മാറിക്കൊണ്ട് ഉപയോഗിക്കാം.",
     feature_coding: "കോഡിംഗ് ലാബ്",
     feature_coding_body: "ബ്രൗസറിൽ കോഡ് എഴുതി പ്രവർത്തിപ്പിക്കുക. പ്രോഗ്രാമിംഗ് ലോജിക് ഘട്ടം ഘട്ടമായി പഠിക്കുക.",
@@ -133,8 +137,8 @@ const dict = {
     feature_accessible_body: "സ്ക്രീൻ റീഡർ പിന്തുണ, ഉയർന്ന കോൺട്രാസ്റ്റ്, വലിയ അക്ഷരം, സ്കിപ്പ് ലിങ്ക്, കീബോർഡ് നാവിഗേഷൻ.",
     hero_sub: "സ്മാർട്ട് അഡാപ്റ്റീവ് ലേണിംഗ്",
     answer_second: "ഉത്തരം രണ്ടാമത്",
-    hero_text: "ക്ലാസ് 6-10 ലേക്ക് അഡാപ്റ്റീവ് ബ്രെയിൻ-ട്രെയിനിംഗ് ഗെയിമുകൾ. ഇരുറ ಭಾಷ,msız, ക്യുറായ്ട്ഡ് മൈൻഡുകൾക്ക്.",
-    start_learning: "അध्ययन ആരംഭിക്കുക",
+    hero_text: "ക്ലാസ് 6-10 ലേക്കുള്ള അഡാപ്റ്റീവ് ബ്രെയിൻ-ട്രെയിനിംഗ് ഗെയിമുകൾ. ഇരുഭാഷാ, സൗജന്യമായി.",
+    start_learning: "പഠിക്കാൻ തുടങ്ങൂ",
     play_iq_games: "ഐക്യു ഗെയിമുകൾ കളിക്കുക",
     what_you_get: "നിങ്ങൾക്ക് ലഭിക്കുന്നത്",
     everything_you_get: "പഠിക്കാനും കളിക്കാനും വളരാനും എല്ലാം ഒരു ഇടത്തിൽ.",
@@ -144,7 +148,7 @@ const dict = {
     left: "ബാക്കി",
     no_games_category: "ഈ വിഭാഗത്തിൽ ഗെയിമുകൾ ഇല്ല.",
     play_game: "ഗെയിം കളിക്കുക",
-    plays_inside: "SAI.YIPudella കളിക്കാം",
+    plays_inside: "SAI.YIP-നുള്ളിൽ കളിക്കാം",
     not_available_offline: "ഓഫ്‌ലൈനിൽ ലഭ്യമല്ല",
     quota_used_up: "കോട്ട പൂർത്തിയായി",
     play: "കളിക്കുക",
@@ -152,8 +156,8 @@ const dict = {
     game_cannot_play: "ഈ ഗെയിം ഇവിടെ കളിക്കാൻ കഴിയില്ല.",
     game_blocks_embedding: "ഈ ഗെയിം മറ്റ് സൈറ്റിൽ ഹോസ്റ്റ് ചെയ്തിരിക്കുന്നു, അത് എംബെഡിംഗ് തടയുന്നു.",
     license: "ലൈസൻസ്:",
-    vlearn: "വിയൻ‍റ്",
-    vlearn_desc: "തത്ത്വചിന്ത, ഗണിതം, കോഡിംഗ് എന്നിവയ്ക്കായ rí）、opensource വീഡിയോകൾ.",
+    vlearn: "വിയൻ",
+    vlearn_desc: "തത്വചിന്ത, ഗണിതം, കോഡിംഗ് എന്നിവയ്ക്കായ ഓപ്പൺസോഴ്‌സ് വീഡിയോകൾ.",
     videos: "വീഡിയോകൾ",
     no_videos_category: "ഈ വിഭാഗത്തിൽ വീഡിയോകൾ ഇല്ല.",
     show_all_videos: "എല്ലാ വീഡിയോകളും കാണൂ",
@@ -162,7 +166,7 @@ const dict = {
     video_cannot_play: "ഈ വീഡിയോ ഇവിടെ കളിക്കാൻ കഴിയില്ല.",
     video_blocks_embedding: "ഈ വീഡിയോ യുട്യൂബ് എംബെഡിംഗ് തടയുന്നു.",
     age: "അവസരം:",
-    watch: "വiewe",
+    watch: "കാണൂ",
     cat_logic_puzzles: "ലോജിക് പസിലുകൾ",
     cat_math: "ഗണിതം",
     cat_geometry: "ജ്യാമിതി",
@@ -171,9 +175,13 @@ const dict = {
     cat_animation: "ഐനിമേഷൻ",
     filter_all: "എല്ലാം",
     filter_logic: "ലോജിക്",
-    filter_observation: "അवलോകനം",
+    filter_observation: "നിരീക്ഷണം",
     filter_problem_solving: "പ്രശ്നപരിഹാരം",
-    filter_reasoning: "ലോജിക്"
+    filter_reasoning: "ചിന്തനഗമനം",
+    presentation_title: "SAI.YIP V3 മൂല്യനിർണ്ണയം",
+    presentation_sub: "V3 വിവരണം കാണൂ — എന്തുമാറ്റി, എന്തുകൊണ്ട് പ്രധാനം.",
+    presentation_open: "Canva-യിൽ തുറക്കുക",
+    presentation_iframe_title: "SAI.YIP V3 മൂല്യനിർണ്ണയ പ്രസംതാരം"
   }
 };
 
