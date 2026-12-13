@@ -1,6 +1,9 @@
 import { getState } from "../store.js";
 import { t } from "../i18n.js";
 
+const PRESENTATION_EMBED_URL = "https://www.canva.com/design/DAHcNQLc1bA/E34LVwFcwI162kraU2idEA/view?embed";
+const PRESENTATION_VIEW_URL = "https://www.canva.com/design/DAHcNQLc1bA/E34LVwFcwI162kraU2idEA/view";
+
 const FEATURES = [
   {
     icon: "🎯",
@@ -43,9 +46,44 @@ export function renderIntro(root) {
   section.className = "intro";
 
   section.appendChild(hero(s.lang));
+  section.appendChild(presentation(s.lang));
   section.appendChild(features(s.lang));
 
   root.appendChild(section);
+}
+
+function presentation(lang) {
+  const wrap = document.createElement("div");
+  wrap.className = "intro-section";
+
+  const head = document.createElement("div");
+  head.className = "intro-head";
+  const h2 = document.createElement("h2");
+  h2.textContent = t("presentation_title", lang);
+  const p = document.createElement("p");
+  p.className = "intro-subtitle";
+  p.textContent = t("presentation_sub", lang);
+  head.append(h2, p);
+
+  const frame = document.createElement("div");
+  frame.className = "intro-embed-frame";
+  const iframe = document.createElement("iframe");
+  iframe.src = PRESENTATION_EMBED_URL;
+  iframe.loading = "lazy";
+  iframe.allow = "fullscreen";
+  iframe.allowFullscreen = true;
+  iframe.title = t("presentation_iframe_title", lang);
+  frame.appendChild(iframe);
+
+  const link = document.createElement("a");
+  link.className = "intro-embed-link";
+  link.href = PRESENTATION_VIEW_URL;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.textContent = t("presentation_open", lang);
+
+  wrap.append(head, frame, link);
+  return wrap;
 }
 
 function hero(lang) {
